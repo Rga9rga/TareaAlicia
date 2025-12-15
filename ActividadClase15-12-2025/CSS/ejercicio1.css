@@ -1,0 +1,132 @@
+body {
+    background-color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.hoja {
+    background-color: white;
+    width: 800px;
+    padding: 30px;
+    margin: 0 auto; /* Forma clásica de centrar */
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* Encabezado */
+.caja-arriba {
+    border: 2px solid #3b5c8d;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.dato-mitad {
+    display: flex;
+    width: 48%; /* Un poco menos del 50% para que quepa */
+}
+
+b {
+    color: #444;
+    margin-right: 10px;
+    white-space: nowrap; /* Para que no se rompa el texto */
+}
+
+.raya {
+    width: 100%;
+    border-bottom: 1px solid #999;
+    height: 15px;
+}
+
+/* Parte Principal */
+.borde-azul {
+    border: 3px solid #3b5c8d;
+    border-radius: 20px;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2c4e80;
+}
+
+.texto-centro {
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+/* Grid */
+.mi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+}
+
+.icono-titulo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icono-titulo img {
+    margin-right: 15px;
+}
+
+.icono-titulo h3 {
+    font-size: 14px;
+}
+
+.desc {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Renglones para escribir */
+.renglon {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.circulo {
+    background-color: #3b5c8d;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 10px;
+    /* Un pequeño hack para centrar el numero verticalmente que usan los novatos */
+    padding-top: 2px; 
+    box-sizing: border-box; 
+}
+
+.raya-gris {
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+    height: 15px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 20px;
+    border: 2px solid #3b5c8d;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 12px;
+}
+
+.raya-final {
+    border-bottom: 1px solid #ccc;
+    margin-top: 20px;
+}
